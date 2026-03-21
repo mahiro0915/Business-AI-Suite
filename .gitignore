@@ -31,3 +31,23 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local additions ###
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment / secrets
+.env
+.env.*
+secrets.*
+
+# logs
+*.log
+
+# screenshots placeholder
+docs/screenshots/
+
+# backup files
+*~
+*.swp
